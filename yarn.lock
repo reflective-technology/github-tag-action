@@ -1742,24 +1742,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/release-notes-generator@npm:^14.1.1":
-  version: 14.1.1
-  resolution: "@semantic-release/release-notes-generator@npm:14.1.1"
-  dependencies:
-    conventional-changelog-angular: "npm:^8.0.0"
-    conventional-changelog-writer: "npm:^8.0.0"
-    conventional-commits-filter: "npm:^5.0.0"
-    conventional-commits-parser: "npm:^6.0.0"
-    debug: "npm:^4.0.0"
-    import-from-esm: "npm:^2.0.0"
-    lodash-es: "npm:^4.17.21"
-    read-package-up: "npm:^11.0.0"
-  peerDependencies:
-    semantic-release: ">=20.1.0"
-  checksum: 10/95b58b59ecb7815a2796b923603227637f0e2c32c0fc4ccbb467ec36e8f0c68bc2adc7a7093de9332a018ecf079a4d3a0442a98dc91bfaa8efd0338995b51d38
-  languageName: node
-  linkType: hard
-
 "@semantic-release/release-notes-generator@npm:^15.0.0-beta.3":
   version: 15.0.0-beta.4
   resolution: "@semantic-release/release-notes-generator@npm:15.0.0-beta.4"
@@ -1776,6 +1758,25 @@ __metadata:
   peerDependencies:
     semantic-release: ">=20.1.0"
   checksum: 10/a2d42c6ae4dc27dd7ea8514eb46038c3560ed799aa094ff7770d0905cb415c1b8d99bd33afa3ab6413095007ab355d51d87fa3cd38be99b7755fd1281d76a9e9
+  languageName: node
+  linkType: hard
+
+"@semantic-release/release-notes-generator@npm:^15.0.1":
+  version: 15.0.1
+  resolution: "@semantic-release/release-notes-generator@npm:15.0.1"
+  dependencies:
+    conventional-changelog-angular: "npm:^9.0.0"
+    conventional-changelog-conventionalcommits: "npm:^10.0.0"
+    conventional-changelog-writer: "npm:^9.0.0"
+    conventional-commits-filter: "npm:^6.0.0"
+    conventional-commits-parser: "npm:^7.0.0"
+    debug: "npm:^4.0.0"
+    import-from-esm: "npm:^2.0.0"
+    lodash-es: "npm:^4.17.21"
+    read-package-up: "npm:^12.0.0"
+  peerDependencies:
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10/31d04cff9499ecec8b84900c6636885fa9061155621dc4ae6c720fa0ae8d161177eee67a63f8b8c2cadf931dfb93dd7dd04ad6633d5e7fbb11704374e58f8fd9
   languageName: node
   linkType: hard
 
@@ -3966,7 +3967,7 @@ __metadata:
     "@octokit/core": "npm:^7.0.8"
     "@octokit/plugin-rest-endpoint-methods": "npm:^18.0.0"
     "@semantic-release/commit-analyzer": "npm:^13.0.1"
-    "@semantic-release/release-notes-generator": "npm:^14.1.1"
+    "@semantic-release/release-notes-generator": "npm:^15.0.1"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^24.19.4"
     "@types/semver": "npm:^7.8.0"
